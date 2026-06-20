@@ -1,0 +1,17 @@
+son i have absolutely no idea how we're going to do this
+okay so. uhhh diagramming time yippee
+
+// home
+|------------------------------------------------|
+|insert cool name                             (?)|
+|------------------------------------------------|
+|                                                |
+|            how the 𝓯𝓻𝓮𝓪𝓴 do i...              |
+|                                                |
+|| |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  ||
+|                                                |
+|   [$ HTML]    [# CSS]    [& JS]    [@ Python]  |
+|                                                |
+|                                                |
+|------------------------------------------------|
+
